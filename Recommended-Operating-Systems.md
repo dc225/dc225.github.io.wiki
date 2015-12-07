@@ -13,3 +13,6 @@
 
 ## Computer
   * [Tails](https://tails.boum.org/)
+
+## Browsing
+  * [Tor Browser](https://www.torproject.org/projects/torbrowser.html.en)
