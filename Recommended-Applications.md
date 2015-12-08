@@ -1,9 +1,9 @@
-# Web Application Vulnerability Assessment
+## Web Application Vulnerability Assessment
 
-## Windows
+### Windows
   * [OWASP Zed Attack Proxy (ZAP) ](https://www.owasp.org/index.php/ZAP)
 
-# Privacy
+## Privacy
 
-## Browsing
+### Browsing
   * [Tor Browser](https://www.torproject.org/projects/torbrowser.html.en)
